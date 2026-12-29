@@ -10,6 +10,8 @@ Welcome to my Cybersecurity learning Journey.  This space documents my progress,
 - [ ] Learn core security concepts (CIA Triad, threat modeling, cryptography)
 - [ ] Practice hands-on labs on platforms like TryHackMe 
 - [ ] Complete rooms on TryHackMe
+- [ ] Earn an entry-level certification 
+- [ ] Build a home lab for offensive and defensive testing
 
 
 ---
@@ -39,5 +41,5 @@ Welcome to my Cybersecurity learning Journey.  This space documents my progress,
 
 ## 🤝 Connect With Me
 * **LinkedIn:** [www.linkedin.com/in/vidhushi-jayasuriya-4ba203441]
-* **TryHackMe / HTB Profile:** [Your Profile URL]
+* **TryHackMe / HTB Profile:** [https://tryhackme.com/p/vidhushijayasuriya?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=20e77fe5021c&utm_source=copy&share_date=2026-12-29&shareCode=caf4c3855d79]
 * **Blog / Portfolio:** [Your Website URL]
